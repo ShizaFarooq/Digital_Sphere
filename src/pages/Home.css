@@ -1,0 +1,122 @@
+.homepage {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  background-color: #f8f9fa;
+  padding: 2rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 200vh;
+}
+
+.homepage.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.notification {
+  background: #0077cc;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #0056b3;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  color: #666;
+  margin: 1rem 0;
+}
+
+.hero button {
+  background: #0056b3;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:  0.3s ease;
+}
+
+.hero button:hover {
+  background: #003d80;
+}
+
+.content {
+  max-width: 800px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.content h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.content p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.content button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: #28a745;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.features {
+  background: #e9f5ff;
+  padding: 3rem 2rem;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.features ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.features li {
+  margin: 0.5rem 0;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 1rem;
+}
+
+.footer button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
